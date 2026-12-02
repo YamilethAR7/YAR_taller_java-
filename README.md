@@ -19,3 +19,7 @@ en tu repositorio de GitHub (`taller-java`, rama `main`).
 
 Los tags van sin prefijo: `m02`, `m03`, …, `m09` y `m10-final`.
 
+
+## Control de versiones
+
+Rama principal: main.

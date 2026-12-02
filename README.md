@@ -23,3 +23,7 @@ Los tags van sin prefijo: `m02`, `m03`, …, `m09` y `m10-final`.
 ## Control de versiones
 
 Rama principal: main.
+
+## Módulo 02
+
+Repositorio inicial configurado en GitHub.
